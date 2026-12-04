@@ -36,77 +36,51 @@
 
       <div class="project-top">
         <div class="project-lead">
-          <p>Projet PPE (Projet Personnel Encadré) de deuxième année réalisé en <strong>groupe de 3</strong> (en collaboration avec Matthieu) : <strong>AGON</strong> est une application web en PHP (architecture MVC) de gestion de tournois de jeux vidéo conçue autour d'un partenariat Capcom, permettant aux joueurs et partenaires de créer, gérer et rejoindre des tournois.</p>
+          <p>Application web en PHP (architecture MVC) de gestion de tournois de jeux vidéo conçue autour d'un partenariat Capcom. Les joueurs et partenaires peuvent créer, gérer et rejoindre des tournois, utiliser un portefeuille de crédits et consulter les classements.</p>
         </div>
         <div class="project-note">
-          <div class="tags" style="margin-bottom: 1rem;">
+          <div class="tags">
             <span class="tag accent">PHP</span><span class="tag accent">SQL</span><span class="tag accent">MVC</span><span class="tag">Tailwind CSS</span><span class="tag">JS</span><span class="tag blue">API RAWG</span>
           </div>
-          <a href="https://github.com/matthieuprudentg-glitch/Projet-MMM" target="_blank" rel="noopener noreferrer" class="btn-ghost" style="font-size: 0.85rem; padding: 0.55rem 1rem;">
-            <i class="bi bi-github"></i> Voir le dépôt GitHub
-          </a>
         </div>
       </div>
 
       <div class="project-detail-grid">
         <div class="project-panel">
-          <h4 class="ent-card-title">Contexte &amp; Équipe</h4>
-          <p>Réalisé en <strong>groupe de 3</strong> en 2ème année de BTS SIO SLAM (en collaboration avec Matthieu sur GitHub), le projet PPE répond au besoin d'une plateforme web complète de tournois e-sport. Les joueurs et partenaires disposent chacun de leur espace dédié pour organiser des compétitions, gérer un portefeuille de crédits et suivre les classements.</p>
+          <h4 class="ent-card-title">Contexte</h4>
+          <p>Dans le cadre du PPE de deuxième année, l'objectif était de concevoir une plateforme complète de tournois e-sport (AGON) avec gestion des joueurs, des enseignes partenaires, des tournois, des inscriptions, des résultats et d'un système de portefeuille de crédits (avec achat de packs simulé via Stripe).</p>
         </div>
         <div class="project-panel">
-          <h4 class="ent-card-title">Technologies &amp; Outils</h4>
+          <h4 class="ent-card-title">Technologies & Outils</h4>
           <ul class="project-list">
             <li>PHP (POO) structuré en architecture MVC (modèles, vues, contrôleurs).</li>
-            <li>MySQL avec PDO et requêtes préparées.</li>
+            <li>MySQL avec PDO, requêtes préparées et base relationnelle de 10 tables.</li>
             <li>Tailwind CSS et JavaScript pour l'interface responsive.</li>
-            <li>API RAWG (via cURL en PHP) pour rechercher et importer les fiches de jeux vidéo.</li>
-            <li>Sessions PHP pour l'authentification et la gestion des rôles (joueur, partenaire, admin).</li>
-            <li>Git &amp; GitHub pour la collaboration en équipe (branches et fusions).</li>
+            <li>API RAWG (via cURL en PHP) pour la recherche dynamique de jeux vidéo.</li>
+            <li>Sessions PHP et hachage des mots de passe pour l'authentification et les rôles.</li>
+            <li>Git & GitHub pour le travail collaboratif.</li>
           </ul>
         </div>
         <div class="project-panel">
-          <h4 class="ent-card-title">Base de données</h4>
-          <p>Une base relationnelle complète (PPE) de 10 tables : joueur, enseigne, jeu, tournoi, inscription, portefeuille, stripe, resultat, mouvement_credit et offres. Elle gère les profils, les inscriptions uniques, les classements et toute la traçabilité des crédits.</p>
+          <h4 class="ent-card-title">Période & Groupe</h4>
+          <p>Projet PPE réalisé en groupe de 3 en deuxième année de BTS SIO SLAM (en collaboration avec Matthieu sur GitHub).</p>
         </div>
       </div>
 
-      <div class="project-detail-grid">
-        <div class="project-panel">
-          <h4 class="ent-card-title">Côté joueur</h4>
-          <ul class="project-list">
-            <li>Inscription, connexion sécurisée (mots de passe hachés) et gestion du profil.</li>
-            <li>Consultation du catalogue des tournois, inscription et suivi des classements.</li>
-            <li>Création et gestion de tournois avec recherche dynamique de jeux via l'API RAWG.</li>
-            <li>Portefeuille virtuel : achat de packs de crédits (Stripe simulé) et historique des mouvements.</li>
-          </ul>
-        </div>
-        <div class="project-panel">
-          <h4 class="ent-card-title">Côté partenaire &amp; admin</h4>
-          <ul class="project-list">
-            <li>Comptes partenaires / enseignes (Capcom, Steam, Twitch, ESL, PlayStation, Red Bull Gaming) avec statut de validation.</li>
-            <li>Dotation en crédits, organisation et financement de tournois avec cashprize.</li>
-            <li>Gestion des accès et des rôles par session (joueur, partenaire, administrateur).</li>
-          </ul>
-        </div>
-        <div class="project-panel">
-          <h4 class="ent-card-title">Ma contribution</h4>
-          <ul class="project-list">
-            <li>Conception et écriture du script SQL de la base de données.</li>
-            <li>Développement des modèles PHP (joueur, enseigne, jeu, tournoi, inscription, portefeuille, résultats et mouvements de crédits).</li>
-            <li>Mise en place du hachage des mots de passe et des contrôles sur les inscriptions et les tournois.</li>
-            <li>Travail collaboratif sur GitHub avec l'équipe (branches, intégrations).</li>
-          </ul>
+      <div class="project-panel" style="margin-bottom: 2rem;">
+        <h4 class="ent-card-title">Illustration</h4>
+        <div class="project-gallery">
+          <div class="project-shot">Aucune capture disponible pour ce projet.</div>
         </div>
       </div>
 
       <div class="project-panel">
-        <h4 class="ent-card-title">Conclusion &amp; Apprentissages</h4>
-        <p>Ce projet PPE en groupe de 3 m'a permis de travailler sur une application métier complète en équipe avec Git et GitHub, de concevoir une base de données relationnelle intégrant un système de portefeuille et de suivi de crédits, et de consolider la séparation MVC entre la logique back-end PHP/MySQL et les vues.</p>
+        <h4 class="ent-card-title">Conclusion & Apprentissages</h4>
+        <p>Ce projet PPE en groupe de 3 m'a permis de concevoir le script SQL de la base de données, de développer les modèles PHP et les contrôles d'inscriptions et de tournois, et de travailler sur une architecture MVC complète en équipe avec Git et GitHub.</p>
       </div>
 
-      <div style="text-align: center; margin-top: 4rem; display: flex; justify-content: center; gap: 1rem; flex-wrap: wrap;">
+      <div style="text-align: center; margin-top: 4rem;">
         <a href="index.html#projets" class="btn-ghost"><i class="bi bi-arrow-left"></i> Retour aux projets</a>
-        <a href="https://github.com/matthieuprudentg-glitch/Projet-MMM" target="_blank" rel="noopener noreferrer" class="btn-primary"><i class="bi bi-github"></i> Code source sur GitHub</a>
       </div>
     </section>
   </main>

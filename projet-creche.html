@@ -48,47 +48,28 @@
       <div class="project-detail-grid">
         <div class="project-panel">
           <h4 class="ent-card-title">Contexte</h4>
-          <p>Le site doit simplifier la gestion d'une crèche : un parent crée son compte, déclare son enfant (avec un éventuel PAI) puis l'inscrit à partir d'une date de début. Un animateur crée son compte et indique ses disponibilités.</p>
+          <p>Le site simplifie la gestion d'une crèche avec plusieurs rôles : un parent crée son compte, déclare son enfant (avec un éventuel PAI) puis l'inscrit à partir d'une date de début ; un animateur crée son compte et met à jour ses disponibilités ; un administrateur consulte l'ensemble des inscriptions.</p>
         </div>
         <div class="project-panel">
           <h4 class="ent-card-title">Technologies & Outils</h4>
           <ul class="project-list">
             <li>PHP pour le back-end, structuré en MVC (modèles, vues, contrôleurs).</li>
-            <li>MySQL avec PDO et requêtes préparées.</li>
+            <li>MySQL avec PDO, requêtes préparées et héritage en base de données.</li>
             <li>daisyUI et Tailwind CSS pour l'interface.</li>
-            <li>Sessions PHP pour la connexion et la gestion des rôles.</li>
+            <li>Sessions PHP pour la connexion et la gestion des rôles (parent, animateur, admin).</li>
             <li>XAMPP pour l'environnement de développement local.</li>
           </ul>
         </div>
         <div class="project-panel">
-          <h4 class="ent-card-title">Base de données</h4>
-          <p>Un utilisateur est spécialisé en parent ou en animateur (héritage), ce qui évite de mélanger les champs propres à chaque rôle. Chaque enfant est rattaché à un parent, et une inscription relie un parent à son enfant avec une date de début.</p>
+          <h4 class="ent-card-title">Période & Groupe</h4>
+          <p>Projet réalisé en cours en deuxième année de BTS SIO SLAM (en cours de développement).</p>
         </div>
       </div>
 
-      <div class="project-detail-grid">
-        <div class="project-panel">
-          <h4 class="ent-card-title">Côté parent</h4>
-          <ul class="project-list">
-            <li>Inscription et connexion.</li>
-            <li>Déclaration d'un enfant : nom, prénom, date de naissance, PAI et son détail.</li>
-            <li>Inscription de l'enfant à la crèche avec une date de début.</li>
-            <li>Liste de ses inscriptions.</li>
-          </ul>
-        </div>
-        <div class="project-panel">
-          <h4 class="ent-card-title">Côté animateur</h4>
-          <ul class="project-list">
-            <li>Création du compte avec son expérience et sa disponibilité.</li>
-            <li>Modification de sa disponibilité depuis son profil.</li>
-          </ul>
-        </div>
-        <div class="project-panel">
-          <h4 class="ent-card-title">Côté admin</h4>
-          <ul class="project-list">
-            <li>Liste de toutes les inscriptions : enfant, PAI, parent, téléphone et date de début.</li>
-            <li>Accès réservé : un parent ou un animateur ne peut pas ouvrir ces pages.</li>
-          </ul>
+      <div class="project-panel" style="margin-bottom: 2rem;">
+        <h4 class="ent-card-title">Illustration</h4>
+        <div class="project-gallery">
+          <div class="project-shot">Aucune capture disponible pour ce projet.</div>
         </div>
       </div>
 
