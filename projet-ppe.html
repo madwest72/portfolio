@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Projet PPE — AGON — DIALLO Mamadou</title>
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.1/font/bootstrap-icons.css">
+</head>
+<body>
+
+  <div class="bg-glow glow-1"></div>
+  <div class="bg-glow glow-2"></div>
+  <div class="scroll-progress" id="scrollProgress"></div>
+
+  <nav class="nav-bar">
+    <a href="index.html#hero" class="nav-logo"><span class="prompt">~/</span>mad.dev</a>
+    <button class="nav-toggle" id="navToggle" aria-label="Menu"><span></span><span></span><span></span></button>
+    <ul class="nav-links" id="navLinks">
+      <li><a href="index.html#hero">intro</a></li>
+      <li><a href="index.html#bts">bts-sio</a></li>
+      <li><a href="index.html#competences">compétences</a></li>
+      <li><a href="index.html#entreprise">entreprise</a></li>
+      <li><a href="index.html#projets" class="active">projets</a></li>
+      
+      <li><a href="index.html#contact">contact</a></li>
+      <li><a href="cv-mamadou-diallo.pdf" download="CV-Mamadou-DIALLO.pdf" class="nav-cv">&darr; CV</a></li>
+    </ul>
+  </nav>
+
+  <main class="project-shell">
+    <section class="section">
+      <p class="section-label">projet école</p>
+      <h1 class="section-title">AGON — Projet PPE</h1>
+      <div class="section-divider"></div>
+
+      <div class="project-top">
+        <div class="project-lead">
+          <p>Projet PPE (Projet Personnel Encadré) de deuxième année réalisé en <strong>groupe de 3</strong> (en collaboration avec Matthieu) : <strong>AGON</strong> est une plateforme de gestion de tournois de jeux vidéo conçue autour d'un partenariat Capcom, combinant une application web (PHP / SQL / JS / Tailwind CSS) et une application desktop d'administration (Java / Swing).</p>
+        </div>
+        <div class="project-note">
+          <div class="tags" style="margin-bottom: 1rem;">
+            <span class="tag accent">PHP</span><span class="tag accent">SQL</span><span class="tag accent">MVC</span><span class="tag">Tailwind CSS</span><span class="tag">JS</span><span class="tag blue">API RAWG</span><span class="tag purple">Java / Swing</span>
+          </div>
+          <a href="https://github.com/matthieuprudentg-glitch/Projet-MMM" target="_blank" rel="noopener noreferrer" class="btn-ghost" style="font-size: 0.85rem; padding: 0.55rem 1rem;">
+            <i class="bi bi-github"></i> Voir le dépôt GitHub
+          </a>
+        </div>
+      </div>
+
+      <div class="project-detail-grid">
+        <div class="project-panel">
+          <h4 class="ent-card-title">Contexte &amp; Équipe</h4>
+          <p>Réalisé en <strong>groupe de 3</strong> en 2ème année de BTS SIO SLAM (en collaboration avec Matthieu sur GitHub), le projet PPE répond au besoin d'une plateforme complète de tournois e-sport. Les joueurs et partenaires peuvent créer, gérer et rejoindre des tournois sur le web, tandis qu'une application desktop Java/Swing assure la modération des tournois et des utilisateurs.</p>
+        </div>
+        <div class="project-panel">
+          <h4 class="ent-card-title">Technologies &amp; Outils</h4>
+          <ul class="project-list">
+            <li>PHP (POO) structuré en architecture MVC (modèles, vues, contrôleurs).</li>
+            <li>MySQL avec PDO et requêtes préparées.</li>
+            <li>Tailwind CSS et JavaScript pour l'interface responsive.</li>
+            <li>API RAWG (via cURL en PHP) pour rechercher et importer les fiches de jeux vidéo.</li>
+            <li>Java / Swing pour l'application lourde d'administration et de modération.</li>
+            <li>Git &amp; GitHub pour la collaboration en équipe (branches et fusions).</li>
+          </ul>
+        </div>
+        <div class="project-panel">
+          <h4 class="ent-card-title">Base de données</h4>
+          <p>Une base relationnelle complète (PPE) de 10 tables : joueur, enseigne, jeu, tournoi, inscription, portefeuille, stripe, resultat, mouvement_credit et offres. Elle gère les profils, les inscriptions uniques, les classements et toute la traçabilité des crédits.</p>
+        </div>
+      </div>
+
+      <div class="project-detail-grid">
+        <div class="project-panel">
+          <h4 class="ent-card-title">Côté joueur</h4>
+          <ul class="project-list">
+            <li>Inscription, connexion sécurisée (mots de passe hachés) et gestion du profil.</li>
+            <li>Consultation du catalogue des tournois, inscription et suivi des classements.</li>
+            <li>Création et gestion de tournois avec recherche dynamique de jeux via l'API RAWG.</li>
+            <li>Portefeuille virtuel : achat de packs de crédits (Stripe simulé) et historique des mouvements.</li>
+          </ul>
+        </div>
+        <div class="project-panel">
+          <h4 class="ent-card-title">Partenaires &amp; Modération</h4>
+          <ul class="project-list">
+            <li>Comptes partenaires / enseignes (Capcom, Steam, Twitch, ESL, PlayStation, Red Bull Gaming) avec statut de validation.</li>
+            <li>Dotation en crédits, organisation et financement de tournois avec cashprize.</li>
+            <li>Application desktop Java / Swing dédiée à la modération des tournois et des comptes.</li>
+          </ul>
+        </div>
+        <div class="project-panel">
+          <h4 class="ent-card-title">Ma contribution</h4>
+          <ul class="project-list">
+            <li>Conception et écriture du script SQL de la base de données.</li>
+            <li>Développement des modèles PHP (joueur, enseigne, jeu, tournoi, inscription, portefeuille, résultats et mouvements de crédits).</li>
+            <li>Mise en place du hachage des mots de passe et des contrôles sur les inscriptions et les tournois.</li>
+            <li>Travail collaboratif sur GitHub avec l'équipe (branches, intégrations).</li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="project-panel">
+        <h4 class="ent-card-title">Conclusion &amp; Apprentissages</h4>
+        <p>Ce projet PPE en groupe de 3 m'a permis de travailler sur une application métier complète en équipe avec Git et GitHub, de concevoir une base de données relationnelle intégrant un système de portefeuille et de suivi de crédits, et de consolider la séparation MVC entre la logique back-end PHP/MySQL et les vues.</p>
+      </div>
+
+      <div style="text-align: center; margin-top: 4rem; display: flex; justify-content: center; gap: 1rem; flex-wrap: wrap;">
+        <a href="index.html#projets" class="btn-ghost"><i class="bi bi-arrow-left"></i> Retour aux projets</a>
+        <a href="https://github.com/matthieuprudentg-glitch/Projet-MMM" target="_blank" rel="noopener noreferrer" class="btn-primary"><i class="bi bi-github"></i> Code source sur GitHub</a>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <span class="t-prompt">~/mad.dev $ </span>
+    <span style="color:var(--accent)">echo</span>
+    <span style="color:#fb923c;">"© 2026 DIALLO Mamadou — BTS SIO SLAM — CFA INSTA Paris"</span>
+  </footer>
+
+  <script src="script.js"></script>
+
+</body>
+</html>
