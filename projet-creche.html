@@ -36,11 +36,11 @@
 
       <div class="project-top">
         <div class="project-lead">
-          <p>Projet de cours de deuxième année : un site web pour une crèche. Les parents peuvent y inscrire leurs enfants, et les animateurs peuvent créer leur compte et renseigner leur disponibilité. Le projet est toujours en cours de développement.</p>
+          <p>Projet de cours de début de deuxième année : une application web complète de gestion de crèche (Les P'tits Lutins). Les parents déclarent et inscrivent leurs enfants (avec gestion du PAI), les animateurs gèrent leur disponibilité et leurs affectations, et l'administrateur pilote les inscriptions et les capacités d'accueil.</p>
         </div>
         <div class="project-note">
           <div class="tags">
-            <span class="tag accent">PHP</span><span class="tag accent">SQL</span><span class="tag accent">MVC</span><span class="tag">daisyUI</span>
+            <span class="tag accent">PHP</span><span class="tag accent">SQL</span><span class="tag accent">MVC</span><span class="tag">daisyUI</span><span class="tag">Tailwind CSS</span>
           </div>
         </div>
       </div>
@@ -48,37 +48,39 @@
       <div class="project-detail-grid">
         <div class="project-panel">
           <h4 class="ent-card-title">Contexte</h4>
-          <p>Le site simplifie la gestion d'une crèche avec plusieurs rôles : un parent crée son compte, déclare son enfant (avec un éventuel PAI) puis l'inscrit à partir d'une date de début ; un animateur crée son compte et met à jour ses disponibilités ; un administrateur consulte l'ensemble des inscriptions.</p>
+          <p>Le site simplifie la gestion d'une crèche avec trois rôles distincts : un parent crée son compte, déclare ses enfants (avec un éventuel PAI) puis les inscrit à une date de début ; un animateur gère sa disponibilité, sa capacité d'accueil et consulte les enfants qui lui sont confiés ; un administrateur dispose d'un tableau de bord pour gérer les utilisateurs et affecter les animateurs disponibles aux inscriptions.</p>
         </div>
         <div class="project-panel">
           <h4 class="ent-card-title">Technologies & Outils</h4>
           <ul class="project-list">
-            <li>PHP pour le back-end, structuré en MVC (modèles, vues, contrôleurs).</li>
-            <li>MySQL avec PDO, requêtes préparées et héritage en base de données.</li>
-            <li>daisyUI et Tailwind CSS pour l'interface.</li>
-            <li>Sessions PHP pour la connexion et la gestion des rôles (parent, animateur, admin).</li>
-            <li>XAMPP pour l'environnement de développement local.</li>
+            <li>PHP (POO) pour le back-end, structuré en architecture MVC (modèles, vues, contrôleurs).</li>
+            <li>MySQL avec PDO, requêtes préparées et héritage en base de données (Users / parent / animateur).</li>
+            <li>daisyUI et Tailwind CSS pour une interface responsive.</li>
+            <li>Sessions PHP et hachage des mots de passe pour l'authentification et la gestion des rôles (parent, animateur, admin).</li>
+            <li>XAMPP pour l'environnement de développement local et Git/GitHub pour le versionning.</li>
           </ul>
         </div>
         <div class="project-panel">
           <h4 class="ent-card-title">Période & Groupe</h4>
-          <p>Projet réalisé en cours en deuxième année de BTS SIO SLAM (en cours de développement).</p>
+          <p>Projet réalisé en cours au début de la deuxième année de BTS SIO SLAM.</p>
         </div>
       </div>
 
       <div class="project-panel" style="margin-bottom: 2rem;">
         <h4 class="ent-card-title">Illustration</h4>
         <div class="project-gallery">
-          <div class="project-shot">Aucune capture disponible pour ce projet.</div>
+          <a class="project-shot" href="img/creche1.png"><img src="img/creche1.png" alt="Capture Gestion de Crèche - Page d'accueil Les P'tits Lutins"></a>
+          <a class="project-shot" href="img/creche2.png"><img src="img/creche2.png" alt="Capture Gestion de Crèche - Liste des inscriptions administrateur"></a>
         </div>
       </div>
 
       <div class="project-panel">
         <h4 class="ent-card-title">Conclusion & Apprentissages</h4>
-        <p>Ce projet m'a permis de concevoir une base de données avec héritage, de travailler en MVC avec une vraie séparation entre la logique (contrôleurs et modèles) et l'affichage (vues), et de gérer plusieurs rôles d'utilisateurs avec leurs propres accès.</p>
+        <p>Ce projet m'a permis de concevoir une base de données relationnelle avec héritage, de travailler en MVC avec une séparation claire entre la logique métier (contrôleurs et modèles) et l'affichage (vues), et de mettre en place un système complet d'affectation avec contrôle des capacités et gestion multi-rôles.</p>
       </div>
 
-      <div style="text-align: center; margin-top: 4rem;">
+      <div style="text-align: center; margin-top: 4rem; display: flex; gap: 1rem; justify-content: center; flex-wrap: wrap;">
+        <a href="https://github.com/madwest72/creche" target="_blank" rel="noopener noreferrer" class="btn-primary"><i class="bi bi-github"></i> Voir sur GitHub</a>
         <a href="index.html#projets" class="btn-ghost"><i class="bi bi-arrow-left"></i> Retour aux projets</a>
       </div>
     </section>
